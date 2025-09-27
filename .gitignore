@@ -1,0 +1,27 @@
+# Model files (too large for GitHub)
+*.keras
+*.h5
+*.json
+
+# Dataset folders
+dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

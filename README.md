@@ -113,13 +113,19 @@ Strategic augmentation pipeline designed to enhance model robustness:
 Human-Emotion-Detection-Using-CNN/
 ├── EmotionDetectionProject.ipynb    # Main project notebook
 ├── HER_Functions.ipynb              # Helper functions
-├── initial_model.keras              # Trained model
-└── dataset/
+├── Test_img_EDWCNN.ipynb            # Image testing notebook
+├── Test_live_video_EDWCNN.ipynb     # Video/webcam testing notebook
+├── haarcascades/                    # Face detection cascades
+├── report/                          # Project report
+├── README.md                        # Project documentation
+└── dataset/                         # Download required datasets here
     ├── FER2013/
     │   ├── train/
     │   └── test/
     └── CK+48(structured_FER2013)/
 ```
+
+**Note**: Model files (`initial_model.keras`, `finedtune_model.keras`) are not included in the repository due to size constraints. Run the `EmotionDetectionProject.ipynb` notebook with the downloaded datasets to generate these models.
 
 ## 🚀 Getting Started
 
